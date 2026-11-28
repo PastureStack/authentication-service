@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 60
     env:
       DAPPER_IMAGE: pasturestack/authentication-service-dapper:${{ github.sha }}
-      TRIVY_IMAGE: aquasec/trivy:0.73.0@sha256:7cced7cae583819fc7806d4cbc0dbbc7cad18b99f7d3e235192e6da8c091045c
+      TRIVY_IMAGE: ghcr.io/aquasecurity/trivy:0.76.2@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb
       VERSION_OVERRIDE: v0.4.48
     steps:
       - name: Check out candidate
