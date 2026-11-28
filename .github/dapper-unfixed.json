@@ -9313,6 +9313,30 @@
       "reason": "Canonical Resolute expat remains deferred; no released compatible fix. Raw finding retained.",
       "checkedAt": "2026-11-28",
       "vendorEvidenceSha256": "e6ebc6305c0e69ab2107cb5a8e80f28082302ef30b5808f36780b8338096ad4f"
+    },
+    {
+      "id": "CVE-2026-121876",
+      "package": "libsystemd0",
+      "version": "259.5-0ubuntu3.4",
+      "purl": "pkg:deb/ubuntu/libsystemd0@259.5-0ubuntu3.4?arch=amd64&distro=ubuntu-26.04",
+      "severity": "MEDIUM",
+      "status": "no_official_fix",
+      "officialEvidence": "https://ubuntu.com/security/cves/CVE-2026-121876.json",
+      "reason": "Official Ubuntu Resolute systemd status deferred; raw no-fix finding retained and not claimed fixed.",
+      "checkedAt": "2026-11-28",
+      "vendorEvidenceSha256": "0d9af26374ecaa4b92684bea836be4a709179c769982bb7e9dfd05d844c5cead"
+    },
+    {
+      "id": "CVE-2026-121876",
+      "package": "libudev1",
+      "version": "259.5-0ubuntu3.4",
+      "purl": "pkg:deb/ubuntu/libudev1@259.5-0ubuntu3.4?arch=amd64&distro=ubuntu-26.04",
+      "severity": "MEDIUM",
+      "status": "no_official_fix",
+      "officialEvidence": "https://ubuntu.com/security/cves/CVE-2026-121876.json",
+      "reason": "Official Ubuntu Resolute systemd status deferred; raw no-fix finding retained and not claimed fixed.",
+      "checkedAt": "2026-11-28",
+      "vendorEvidenceSha256": "0d9af26374ecaa4b92684bea836be4a709179c769982bb7e9dfd05d844c5cead"
     }
   ]
 }
