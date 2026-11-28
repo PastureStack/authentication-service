@@ -116,9 +116,9 @@ jobs:
         shell: bash
         run: |
           set -Eeuo pipefail
-          trivy_version=0.73.0
-          trivy_sha256=2edd39da482bb4e9831962487b68f68e3928ec3137794757f54d00383d79547b
-          trivy_source_sha=40c73e5d6166dcc0346a1ab4e94499d1572854e4
+          trivy_version=0.76.2
+          trivy_sha256=bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf
+          trivy_source_sha=3f6334d223b52188324af3b9923b4249cd206652
           trivy_root="${RUNNER_TEMP}/trivy-${trivy_version}"
           trivy_asset="${trivy_root}/trivy_${trivy_version}_Linux-64bit.tar.gz"
           mkdir -p "$trivy_root"
@@ -235,7 +235,7 @@ jobs:
             printf -- '- Source commit: `%s`\n' "$SOURCE_SHA"
             printf -- '- Artifact SHA-256: `%s`\n\n' "$artifact_sha"
             printf 'Two clean builds produced byte-identical archives. The full race-enabled test suite, formatting check, and static analysis passed before publication.\n\n'
-            printf 'The release includes source and product CycloneDX 1.7 SBOMs, complete Trivy JSON reports, Critical/High gates, OpenVEX applicability evidence, checksums, and GitHub-hosted SLSA provenance and SBOM attestations. Trivy 0.73.0 was fixed by exact asset SHA-256 and version checked before use.\n\n'
+            printf 'The release includes source and product CycloneDX 1.7 SBOMs, complete Trivy JSON reports, Critical/High gates, OpenVEX applicability evidence, checksums, and GitHub-hosted SLSA provenance and SBOM attestations. Trivy 0.76.2 was fixed by exact asset SHA-256 and version checked before use.\n\n'
             if [[ "$TRIVY_ATTESTATION_STATUS" == verified ]]; then
               printf 'The Trivy asset provenance was also verified against its release workflow, tag, and source commit.\n\n'
             else
