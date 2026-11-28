@@ -2,8 +2,8 @@
   "@context": "https://openvex.dev/ns/v0.2.0",
   "@id": "https://github.com/PastureStack/authentication-service/security/openvex/dapper/2026-11-13",
   "author": "PastureStack contributors",
-  "timestamp": "2026-11-13T00:00:00Z",
-  "version": 4,
+  "timestamp": "2026-11-28T00:00:00Z",
+  "version": 5,
   "statements": [
     {
       "vulnerability": {
@@ -11,12 +11,12 @@
       },
       "products": [
         {
-          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-43.43?arch=amd64&distro=ubuntu-26.04"
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
         }
       ],
       "status": "not_affected",
       "justification": "vulnerable_code_not_present",
-      "impact_statement": "The exact Ubuntu 26.04 amd64 7.0.0-43.43 linux-libc-dev package contains user-space API headers only. The gate checks the native package contents, absence of kernel images and modules, and the exact current raw findings and package identity. This statement covers only these kernel implementation findings in the build stage. The two products are scanned separately."
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
     },
     {
       "vulnerability": {
@@ -24,12 +24,25 @@
       },
       "products": [
         {
-          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-43.43?arch=amd64&distro=ubuntu-26.04"
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
         }
       ],
       "status": "not_affected",
       "justification": "vulnerable_code_not_present",
-      "impact_statement": "The exact Ubuntu 26.04 amd64 7.0.0-43.43 linux-libc-dev package contains user-space API headers only. The gate checks the native package contents, absence of kernel images and modules, and the exact current raw findings and package identity. This statement covers only these kernel implementation findings in the build stage. The two products are scanned separately."
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100081"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
     },
     {
       "vulnerability": {
@@ -37,12 +50,12 @@
       },
       "products": [
         {
-          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-43.43?arch=amd64&distro=ubuntu-26.04"
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
         }
       ],
       "status": "not_affected",
       "justification": "vulnerable_code_not_present",
-      "impact_statement": "The exact Ubuntu 26.04 amd64 7.0.0-43.43 linux-libc-dev package contains user-space API headers only. The gate checks the native package contents, absence of kernel images and modules, and the exact current raw findings and package identity. This statement covers only these kernel implementation findings in the build stage. The two products are scanned separately."
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
     },
     {
       "vulnerability": {
@@ -50,12 +63,12 @@
       },
       "products": [
         {
-          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-43.43?arch=amd64&distro=ubuntu-26.04"
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
         }
       ],
       "status": "not_affected",
       "justification": "vulnerable_code_not_present",
-      "impact_statement": "The exact Ubuntu 26.04 amd64 7.0.0-43.43 linux-libc-dev package contains user-space API headers only. The gate checks the native package contents, absence of kernel images and modules, and the exact current raw findings and package identity. This statement covers only these kernel implementation findings in the build stage. The two products are scanned separately."
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
     },
     {
       "vulnerability": {
@@ -63,12 +76,12 @@
       },
       "products": [
         {
-          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-43.43?arch=amd64&distro=ubuntu-26.04"
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
         }
       ],
       "status": "not_affected",
       "justification": "vulnerable_code_not_present",
-      "impact_statement": "The exact Ubuntu 26.04 amd64 7.0.0-43.43 linux-libc-dev package contains user-space API headers only. The gate checks the native package contents, absence of kernel images and modules, and the exact current raw findings and package identity. This statement covers only these kernel implementation findings in the build stage. The two products are scanned separately."
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
     },
     {
       "vulnerability": {
@@ -76,12 +89,12 @@
       },
       "products": [
         {
-          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-43.43?arch=amd64&distro=ubuntu-26.04"
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
         }
       ],
       "status": "not_affected",
       "justification": "vulnerable_code_not_present",
-      "impact_statement": "The exact Ubuntu 26.04 amd64 7.0.0-43.43 linux-libc-dev package contains user-space API headers only. The gate checks the native package contents, absence of kernel images and modules, and the exact current raw findings and package identity. This statement covers only these kernel implementation findings in the build stage. The two products are scanned separately."
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
     },
     {
       "vulnerability": {
@@ -89,12 +102,12 @@
       },
       "products": [
         {
-          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-43.43?arch=amd64&distro=ubuntu-26.04"
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
         }
       ],
       "status": "not_affected",
       "justification": "vulnerable_code_not_present",
-      "impact_statement": "The exact Ubuntu 26.04 amd64 7.0.0-43.43 linux-libc-dev package contains user-space API headers only. The gate checks the native package contents, absence of kernel images and modules, and the exact current raw findings and package identity. This statement covers only these kernel implementation findings in the build stage. The two products are scanned separately."
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
     },
     {
       "vulnerability": {
@@ -102,12 +115,1884 @@
       },
       "products": [
         {
-          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-43.43?arch=amd64&distro=ubuntu-26.04"
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
         }
       ],
       "status": "not_affected",
       "justification": "vulnerable_code_not_present",
-      "impact_statement": "The exact Ubuntu 26.04 amd64 7.0.0-43.43 linux-libc-dev package contains user-space API headers only. The gate checks the native package contents, absence of kernel images and modules, and the exact current raw findings and package identity. This statement covers only these kernel implementation findings in the build stage. The two products are scanned separately."
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98869"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98890"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99239"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99260"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99270"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99272"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99274"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99275"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99282"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99287"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99288"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99290"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99292"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99295"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99302"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99304"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99306"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99310"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99311"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99312"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99317"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99320"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99337"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99343"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99344"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99345"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99350"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99352"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99355"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99356"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99357"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99361"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99362"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99366"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99369"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99377"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99380"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99383"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99384"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99386"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99388"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99389"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99395"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99396"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99400"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99422"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99423"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99424"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99425"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99429"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99432"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99441"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99448"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99451"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99454"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99460"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99462"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99463"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99468"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99471"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99472"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99473"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99477"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99478"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99480"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99484"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99485"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99489"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99506"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99507"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99510"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99515"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99522"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99523"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99526"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99528"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99530"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99531"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99532"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99535"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99536"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99539"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99540"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99541"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99542"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99544"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99546"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99549"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99554"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99556"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99573"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99574"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99575"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99577"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99578"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99580"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99582"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99583"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99586"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99590"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99591"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99592"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99599"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99601"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99602"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99657"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99659"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99661"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99667"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99668"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99672"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99675"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99676"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99677"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99678"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99679"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99688"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99690"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99697"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99706"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99707"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99709"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99710"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99722"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99725"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99730"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99735"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99744"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99753"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99754"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99755"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99758"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99760"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99761"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99762"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99767"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99773"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99775"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99784"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99792"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99794"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99798"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99800"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99804"
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/linux-libc-dev@7.0.0-44.44?arch=amd64&distro=ubuntu-26.04"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "The exact signed Ubuntu linux-libc-dev 7.0.0-44.44 artifact contains UAPI headers/docs only, not the Linux kernel implementation described by this finding. Native CI verifies every installed package path and absence of kernel images/modules. Delivered products are independently scanned; this does not qualify a host kernel or other package."
     }
   ]
 }

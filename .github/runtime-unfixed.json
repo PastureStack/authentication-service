@@ -1,4 +1,17 @@
 {
   "repository": "PastureStack/authentication-service",
-  "unfixed": []
+  "unfixed": [
+    {
+      "id": "CVE-2025-66382",
+      "package": "libexpat1",
+      "version": "2.7.4-1ubuntu0.3",
+      "purl": "pkg:deb/ubuntu/libexpat1@2.7.4-1ubuntu0.3?arch=amd64&distro=ubuntu-26.04",
+      "severity": "MEDIUM",
+      "status": "no_official_fix",
+      "officialEvidence": "https://ubuntu.com/security/cves/CVE-2025-66382.json",
+      "reason": "Canonical Resolute expat remains deferred; no released compatible fix. Raw finding retained.",
+      "checkedAt": "2026-11-28",
+      "vendorEvidenceSha256": "e6ebc6305c0e69ab2107cb5a8e80f28082302ef30b5808f36780b8338096ad4f"
+    }
+  ]
 }

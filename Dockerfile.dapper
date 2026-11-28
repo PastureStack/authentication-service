@@ -139,6 +139,11 @@ RUN git config --system --add safe.directory ${DAPPER_SOURCE} && \
     mkdir -p /go /tmp/go-build-cache /tmp/go-config && \
     chown -R 65532:65532 /go /tmp/go-build-cache /tmp/go-config
 
+
+# Separate current security overlay keeps the frozen build baseline reproducible.
+COPY ubuntu-builder-security-20261128.lock /licenses/ubuntu-builder-security-20261128.lock
+RUN UBUNTU_SECURITY_ARCHIVE=https://archive.ubuntu.com/ubuntu sh /usr/local/libexec/pasturestack/install-ubuntu-security-updates /licenses/ubuntu-builder-security-20261128.lock /etc/ssl/certs/ca-certificates.crt
+
 USER 65532:65532
 
 ENTRYPOINT ["./scripts/entry"]

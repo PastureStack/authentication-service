@@ -10,7 +10,7 @@ PastureStack is an independent community effort to preserve, audit, and moderniz
 
 ## Project status
 
-The current compatibility release is [v0.4.47](https://github.com/PastureStack/authentication-service/releases/tag/v0.4.47).
+The current compatibility release is [v0.4.48](https://github.com/PastureStack/authentication-service/releases/tag/v0.4.48).
 Its original producer and archive checksum are recorded under
 [Full-severity security release](#full-severity-security-release).
 
@@ -95,9 +95,9 @@ Linux/arm64. This release's artifact qualification covers Linux/amd64 only,
 not an ARM64 binary build. The compiler update includes the crypto/x509 fix
 for CVE-2026-111943; authentication behavior is unchanged.
 
-Set `VERSION_OVERRIDE=v0.4.47` for the reviewed identity-security compatibility
+Set `VERSION_OVERRIDE=v0.4.48` for the reviewed identity-security compatibility
 release. Packaging produces the deterministic, versioned
-`authentication-service-0.4.47-linux-amd64.tar.xz` asset. The manually
+`authentication-service-0.4.48-linux-amd64.tar.xz` asset. The manually
 dispatched release workflow runs the full test and validation suite twice,
 requires byte-identical packages, verifies a fixed and attested security
 scanner, publishes CycloneDX SBOMs and scan evidence, and publishes the
@@ -136,14 +136,14 @@ Maintained Go builds select the patched Go 1.27.4 compiler without raising the e
 
 ## Full-severity security release
 
-The compatible security release [v0.4.47](https://github.com/PastureStack/authentication-service/releases/tag/v0.4.47) is published. It uses Go 1.27.4 and current x/net and x/crypto releases. It keeps
+The compatible security release [v0.4.48](https://github.com/PastureStack/authentication-service/releases/tag/v0.4.48) is published. It uses Go 1.27.4 and current x/net and x/crypto releases. It keeps
 the existing API and minimum Go language version while updating the compiler to
 Go 1.27.4, `golang.org/x/net` to v0.60.0 and `golang.org/x/crypto` to v0.57.0.
 The release gate now rejects every officially fixable vulnerability, regardless
 of severity, and any unreviewed low/medium or unknown finding. The sole OpenPGP
 VEX is bound to the exact module version and a recorded dependency graph proving
 that the vulnerable package is not imported. Previously published v0.4.45 is
-retained for provenance and is superseded by v0.4.47.
+retained for provenance and is superseded by v0.4.48.
 
 The published archive was built from producer
 `35333ee3e40d9de032c10307ee80113c980be00a`, with SHA256
