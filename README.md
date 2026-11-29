@@ -130,9 +130,12 @@ See [OpenID Connect](docs/openid-connect.md),
 
 The inherited project remains licensed under [Apache License 2.0](LICENSE). Copyright and attribution for inherited work and vendored dependencies remain with their respective authors and contributors. PastureStack contributors claim authorship only for their own changes.
 
-## October 2026 security maintenance
+## Build security
 
-Maintained Go builds select the patched Go 1.27.4 compiler without raising the existing Go language requirement. Ubuntu build/runtime stages apply the checksum-pinned `ca-certificates 20260816ubuntu0.26.04.1` security package after their frozen APT baseline; the final trust store and installed version are verified. Release artifacts must pass the repository's existing checks before publication.
+Build and runtime versions are checksum-pinned in the build recipe. Release
+checks verify the actual executable dependencies, package inventory and SBOM;
+source declarations alone do not establish installed versions. Raw scan reports
+and the exact vendor-unfixed review ledger remain part of the release evidence.
 
 ## Full-severity security release
 
