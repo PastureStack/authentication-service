@@ -10,22 +10,8 @@ PastureStack is an independent community effort to preserve, audit, and moderniz
 
 ## Project status
 
-The current compatibility release is [v0.4.48](https://github.com/PastureStack/authentication-service/releases/tag/v0.4.48).
-Its original producer and archive checksum are recorded under
-[Full-severity security release](#full-severity-security-release).
-
-Previous maintenance release [`v0.4.45`](https://github.com/PastureStack/authentication-service/releases/tag/v0.4.45)
-rebuilds the unchanged runtime with Go 1.27.4.
-Its disposable AMD64 release builder pins the official curl 8.18.0-1ubuntu2.8
-payload hashes, plus OpenSSL 3.5.5-1ubuntu3.7 from the signed frozen Ubuntu snapshot.
-Linux user-space headers are pinned to 7.0.0-38.38; exact reviewed header-only
-VEX statements do not claim a host-kernel fix or cover the Go runtime.
-The existing raw-to-VEX equality, no-kernel-package and independent product
-gates remain required. Component publication and anonymous asset readback passed;
-matching Server assembly and runtime acceptance remain separate.
-
-Existing published tags and assets remain immutable. The current release
-retains the existing Ubuntu 26.04,
+This checkout targets `v0.4.49` with `golang.org/x/net` v0.64.0 and
+`golang.org/x/crypto` v0.60.0. It retains Ubuntu 26.04 support and the existing
 JWT, cookie, TLS, LDAP, GitHub, Shibboleth,
 dependency, and build maintenance. It includes a provider-neutral OpenID Connect
 authorization-code client with discovery, PKCE S256, nonce validation,
@@ -90,21 +76,11 @@ make build
 make package
 ```
 
-The compiler archives are checksum-pinned Go 1.27.4 for Linux/amd64 and
-Linux/arm64. This release's artifact qualification covers Linux/amd64 only,
-not an ARM64 binary build. The compiler update includes the crypto/x509 fix
-for CVE-2026-111943; authentication behavior is unchanged.
-
-Set `VERSION_OVERRIDE=v0.4.48` for the reviewed identity-security compatibility
-release. Packaging produces the deterministic, versioned
-`authentication-service-0.4.48-linux-amd64.tar.xz` asset. The manually
-dispatched release workflow runs the full test and validation suite twice,
-requires byte-identical packages, verifies a fixed and attested security
-scanner, publishes CycloneDX SBOMs and scan evidence, and publishes the
-reviewed archive on GitHub. The build container runs without root privileges
-and contains no nested Docker client or host socket. PastureStack Server
-consumes that immutable release directly, so
-operators do not need to host an artifact mirror.
+The build pins Go 1.27.5. For the Linux/amd64 package, set
+`VERSION_OVERRIDE=v0.4.49`. The expected archive is
+`authentication-service-0.4.49-linux-amd64.tar.xz`. Keep the build unprivileged,
+with no nested Docker client or host socket. Only the matching signed release
+is suitable for inclusion in Server.
 
 Before enabling GitHub Enterprise, OpenID Connect, or URL-based SAML metadata,
 the server operator must authorize every exact external origin through
@@ -137,22 +113,12 @@ checks verify the actual executable dependencies, package inventory and SBOM;
 source declarations alone do not establish installed versions. Raw scan reports
 and the exact vendor-unfixed review ledger remain part of the release evidence.
 
-## Full-severity security release
+## Release verification
 
-The compatible security release [v0.4.48](https://github.com/PastureStack/authentication-service/releases/tag/v0.4.48) is published. It uses Go 1.27.4 and current x/net and x/crypto releases. It keeps
-the existing API and minimum Go language version while updating the compiler to
-Go 1.27.4, `golang.org/x/net` to v0.60.0 and `golang.org/x/crypto` to v0.57.0.
-The release gate now rejects every officially fixable vulnerability, regardless
-of severity, and any unreviewed low/medium or unknown finding. The sole OpenPGP
-VEX is bound to the exact module version and a recorded dependency graph proving
-that the vulnerable package is not imported. Previously published v0.4.45 is
-retained for provenance and is superseded by v0.4.48.
-
-The published archive was built from producer
-`35333ee3e40d9de032c10307ee80113c980be00a`, with SHA256
-`15950344ac9cc688610eae6d1c023ae6ba66182de675f04445f4c98ced2f19ec`.
-See the [official publication](https://github.com/PastureStack/authentication-service/actions/runs/39974158355)
-for artifact evidence; deployment acceptance remains separate.
+Use the [published assets](https://github.com/PastureStack/authentication-service/releases)
+for deployment. Verify the producer, archive digest, signature and SBOM together.
+The build must retain its dependency graph and reviewed exclusions. Package
+verification and the Server sign-in test must both pass.
 
 ### Complete build-environment gate
 
