@@ -2,7 +2,7 @@ module github.com/rancher/go-rancher
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/gorilla/context v1.1.2
@@ -13,6 +13,6 @@ require (
 )
 
 require (
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 )
